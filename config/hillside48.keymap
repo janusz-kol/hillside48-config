@@ -18,16 +18,10 @@
     combos {
         compatible = "zmk,combos";
 
-        layer {
+        numbers-layer {
             bindings = <&tog 1>;
             key-positions = <45 33>;
-            layers = <0>;
-        };
-
-        lay0 {
-            bindings = <&tog 0>;
-            key-positions = <45 33>;
-            layers = <1>;
+            layers = <0 1>;
         };
     };
 
