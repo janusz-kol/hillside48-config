@@ -73,10 +73,10 @@
         colemak_layer {
             display-name = "Colemak Layer";
             bindings = <
-&kp TAB    &kp Q        &kp W        &kp F                     &kp P         &kp B                     &kp J      &kp L         &kp U         &kp Y        &kp SEMICOLON  &kp BSPC
-&kp ESC    &hrm LGUI A  &hrm RALT R  &hrm LCTRL S              &hrm RSHFT T  &kp G                     &kp M      &hrm RSHFT N  &hrm RCTRL E  &hrm RALT I  &hrm RGUI O    &kp SQT
-&kp LSHFT  &kp Z        &kp X        &kp C                     &kp D         &kp V                     &kp PG_UP  &kp PG_DN     &kp K         &kp H        &kp COMMA      &kp DOT   &kp FSLH  &mt RSHFT RET
-&kp LCTRL  &mo 2        &kp LGUI     &spc_lower LOWER_L SPACE  &kp TAB       &spc_lower RAISE_L ENTER  &kp SPACE  &kp RALT      &kp RGUI      &kp RIGHT
+&kp TAB    &kp Q  &kp W        &kp F                     &kp P         &kp B                     &kp J      &kp L         &kp U         &kp Y        &kp SEMICOLON  &kp BSPC
+&kp ESC    &kp A  &hrm RALT R  &hrm LCTRL S              &hrm RSHFT T  &kp G                     &kp M      &hrm RSHFT N  &hrm RCTRL E  &hrm RALT I  &hrm RGUI O    &kp SQT
+&kp LSHFT  &kp Z  &kp X        &kp C                     &kp D         &kp V                     &kp PG_UP  &kp PG_DN     &kp K         &kp H        &kp COMMA      &kp DOT   &kp FSLH  &mt RSHFT RET
+&kp LCTRL  &mo 2  &kp LGUI     &spc_lower LOWER_L SPACE  &kp TAB       &spc_lower RAISE_L ENTER  &kp SPACE  &kp RALT      &kp RGUI      &kp RIGHT
             >;
 
             sensor-bindings =
